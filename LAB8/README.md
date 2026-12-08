@@ -7,7 +7,6 @@
 | Họ và tên | Nguyễn Hữu Bình |
 | MSSV | 1150080005 |
 | Lớp | CNPM1 |
-| STT | 11 |
 | Môn học | An toàn và bảo mật hệ thống thông tin |
 | Bài thực hành | LAB 8 |
 
