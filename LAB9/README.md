@@ -1,11 +1,13 @@
 # LAB 9 – REMOTE DNS CACHE POISONING
-
-## 1. Giới thiệu
-
-- Môn học: An toàn và bảo mật hệ thống thông tin.
-- Lớp: 11_CNPM1.
-- Chủ đề: Remote DNS Cache Poisoning (Kaminsky).
-- Môi trường: VMware Workstation, pfSense, Kali Linux và BIND9.
+| Thông tin | Nội dung |
+|---|---|
+| Họ và tên | Nguyễn Hữu Bình |
+| MSSV | 1150080005 |
+| Lớp | 11_CNPM1 |
+| Môn học | An toàn và bảo mật hệ thống thông tin |
+| Giảng viên | Huỳnh Phạm Trọng |
+| Bài thực hành | LAB 9 – Remote DNS Cache Poisoning |
+| Ngày thực hành | 08/12/2026 |
 
 ## 2. Mục tiêu bài thực hành
 
